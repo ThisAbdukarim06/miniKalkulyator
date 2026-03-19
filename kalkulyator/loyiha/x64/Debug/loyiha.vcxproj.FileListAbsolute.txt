@@ -1,0 +1,3 @@
+E:\loyiha\loyiha\x64\Debug\loyiha.vcxproj.AssemblyReference.cache
+E:\loyiha\loyiha\x64\Debug\loyiha.MyForm.resources
+E:\loyiha\loyiha\x64\Debug\loyiha.vcxproj.GenerateResource.cache
